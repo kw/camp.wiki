@@ -10,7 +10,7 @@ These include things like:
 
 * A feature might have an _option_, and the feature may or may not be taken multiple times, and may or may not allow free text entry. For example, Lore [Religious], Weapon Specialization [Flail], Batch Process [Alchemy]. These options may be referenced elsewhere - for example, a feature might grant Lore [Arcana] for free, or give a discount on Lore [Noble], or require that Lore [History] has been purchased.
 
-* A feature might have one or more _choices_. Often it's a simple as "choose one out of the following features to receive". The most frequent cause of needing custom code for a sheet mechanic is a choice with unique behavior.
+* A feature might have one or more [[Choices]]. Often it's a simple as "choose one out of the following features to receive". The most frequent cause of needing custom code for a sheet mechanic is a choice with unique behavior.
 
 
 ### Skills/Perks/Etc.
